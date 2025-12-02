@@ -4,7 +4,7 @@
 Saya Dhiya Ulhaq dengan NIM 2407716 Mengerjakan Tugas Praktikum 10 (MVVM) dalam Mata Kuliah Desain Pemrograman Berorientasi Objek untuk Keberkahan-Nya Maka Saya Tidak Akan Melakukan Kecurangan Seperti Yang Telah di Spesifikasikan. Aamiin
 
 ## Penjelasan Desain Program
-Home Inventory & Maintenance System adalah aplikasi berbasis web yang digunakan untuk mencatat dan mengelola ruangan dan perabotan dari rumah. Tujuannya membantu pemilik rumah mengatur inventaris dan memantau perawatan rutin agar barang tetap terawat dan terkontrol. Program ini menggunakan arsitektur **MVVM (Model–View–ViewModel)** untuk memisahkan logika bisnis, tampilan, dan kontrol.
+**Home Inventory & Maintenance System** adalah aplikasi berbasis web yang digunakan untuk mencatat dan mengelola ruangan dan perabotan dari rumah. Tujuannya membantu pemilik rumah mengatur inventaris dan memantau perawatan rutin agar barang tetap terawat dan terkontrol. Program ini menggunakan arsitektur **MVVM (Model–View–ViewModel)** untuk memisahkan logika bisnis, tampilan, dan kontrol.
 
 Terdapat 5 tabel beserta atribut pada database, diantaranya:
 1. **Tabel `rooms`**
@@ -57,7 +57,7 @@ Terdapat 5 tabel beserta atribut pada database, diantaranya:
 
 ### Desain Arsitektur Program
 
-1. Model
+1. **Model**
 
     Model mewakili struktur data dan proses CRUD ke database. selain itu, mengembalikan data dalam bentuk array `(PDO::FETCH_ASSOC)`. Contoh model diantaranya:
 
@@ -67,7 +67,7 @@ Terdapat 5 tabel beserta atribut pada database, diantaranya:
     - `MaintenanceTask.php`
     - `MaintenanceLog.php`
 
-2. View
+2. **View**
 
     View hanya menampilkan tampilan UI yang dilihat pengguna dan setiap view hanya menampilkan data tanpa logika bisnis. Terdapat dua jenis:
     - **List View** → menampilkan tabel data
@@ -82,7 +82,7 @@ Terdapat 5 tabel beserta atribut pada database, diantaranya:
     - `maintenance_logs_list.php`
     - `maintenance_logs_form.php`
 
-3. ViewModel
+3. **ViewModel**
 
     Bagian yang menghubungkan Model dengan View. Disinilah logika aplikasi berjalan dengan memanggil fungsi model CRUD dan mengambil data untuk dikirim ke View.
     Contoh viewmodel:
@@ -117,4 +117,6 @@ Bertujuan untuk menetapkan jenis tugas yang perlu dilakukan untuk tiap barang. U
 
 Bertujuan untuk mencatat kapan tugas perawatan dilakukan. Setiap log berisi `task_id` dan `date_done`. User memilih **Add Log** yang berisi task + tanggal, **Edit Log**, dan **Delete Log**. Dengan logs, user dapat melihat kapan terakhir perawatan dilakukan, tugas apa saja yang sudah dilakukan, serta barang mana yang belum dirawat.
 
+
 ## Dokumentasi
+https://github.com/user-attachments/assets/3bca2449-7baa-490e-9e2c-3a2b5c68a75b
